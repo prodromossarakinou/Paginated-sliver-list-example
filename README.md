@@ -1,4 +1,4 @@
-# test124
+# Paginated Sliver list example
 
 Flutter example app for dynamic paginated lists with `CustomScrollView` + slivers.
 
